@@ -1,6 +1,6 @@
 # I am Stefano Lupano
 
-I build software that belongs to the people who use it: it runs on your PC, it is free, and you can read the code.
+I build software that belongs to the people who use it: it runs on your PC and it is free. As a rule you can also read the code. Zanmato is a deliberate exception, and [I explain why](https://github.com/lupanostefano/zanmato#why-you-cannot-read-its-code).
 
 <a href="https://github.com/lupanostefano/zanmato"><img src="https://raw.githubusercontent.com/lupanostefano/zanmato/main/grafica/testa.jpg" alt="Zanmato, by Stefano Lupano: local AI on your own graphics card. One switch: on, off." width="720"></a>
 
