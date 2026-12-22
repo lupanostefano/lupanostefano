@@ -10,7 +10,6 @@ I build software that belongs to the people who use it: it runs on your PC and i
 |---|---|
 | **[Zanmato](https://github.com/lupanostefano/zanmato)** | Your graphics card can run AI. Zanmato gives it a switch. [Get it from the Microsoft Store](https://apps.microsoft.com/detail/9PDPFZQJMQQV) |
 | **[VersoCon](https://github.com/lupanostefano/versocon)** | Convert photos, PDFs, Office files and videos without uploading them to anyone |
-| **[Gravitone](https://github.com/lupanostefano/Gravitone)** | A real Dock for Windows 11, and the taskbar always comes back |
 
 In progress: [BureauTrans](https://github.com/lupanostefano/BureauTrans), offline translation of documents between Italian and English, and [Eden](https://github.com/lupanostefano/eden-local-agent), a personal AI companion that runs locally.
 
